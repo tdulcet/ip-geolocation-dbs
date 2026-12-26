@@ -3,6 +3,10 @@
 ### Unreleased
 
 
+### 2026-12-26
+- [Updated databases 2026-12-26.](https://gitlab.com/tdulcet/ip-geolocation-dbs/-/commit/2f0cb8a7d8fc42e705884e87163bec7de3951e94)
+
+
 ### 2026-12-25
 - [Updated databases 2026-12-25.](https://gitlab.com/tdulcet/ip-geolocation-dbs/-/commit/87d035ad3005d6044b65e37e90f9941d731b3338)
 
